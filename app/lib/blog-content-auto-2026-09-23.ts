@@ -1044,7 +1044,7 @@ export const autoPublish20260923Articles: BlogArticle[] = [
         "blocks": [
           {
             "type": "paragraph",
-            "html": "Firecrawl launched Alexandria on September 22, 2026 as a knowledge layer for AI agents. Instead of forcing an agent to choose separately between web search, scraping, a specialist API and a private index, Alexandria is designed to give it one way to discover a source, inspect what that source contains and retrieve the relevant information."
+            "html": "<a href=\"https://alexandria.firecrawl.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Firecrawl Alexandria</a> launched on September 22, 2026 as a knowledge layer for AI agents. Instead of forcing an agent to choose separately between web search, scraping, a specialist API and a private index, Alexandria is designed to give it one way to discover a source, inspect what that source contains and retrieve the relevant information."
           },
           {
             "type": "paragraph",
@@ -1156,7 +1156,7 @@ export const autoPublish20260923Articles: BlogArticle[] = [
         "blocks": [
           {
             "type": "paragraph",
-            "html": "Firecrawl Alexandria is designed to let an AI agent retrieve information from more than ordinary webpages. It combines the live web with official data providers, specialized connectors and Firecrawl indexes, while exposing those sources through the Firecrawl agent tooling."
+            "html": "<a href=\"https://alexandria.firecrawl.dev\" target=\"_blank\" rel=\"noopener noreferrer\">Firecrawl Alexandria</a> is designed to let an AI agent retrieve information from more than ordinary webpages. It combines the live web with official data providers, specialized connectors and Firecrawl indexes, while exposing those sources through the Firecrawl agent tooling."
           },
           {
             "type": "paragraph",
