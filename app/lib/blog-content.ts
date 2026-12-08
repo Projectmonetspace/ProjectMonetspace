@@ -50,14 +50,14 @@ const qwen: BlogArticle = {
   category: "AI",
   author: "Project Monet",
   datePublished: "2026-08-27",
-  dateModified: "2026-08-27",
+  dateModified: "2026-12-08",
   ogAlt: "Project Monet editorial graphic for Qwen3.8-Flash-Next and its Qwen4 architecture preview",
   sections: [
     {
       id: "in-brief",
       title: "Qwen3.8-Flash-Next in brief",
       blocks: [
-        { type: "paragraph", html: "Qwen3.8-Flash-Next is a newly released <strong>multimodal mixture-of-experts model</strong> from Qwen. The company describes it as both a cost-efficiency-focused model and an <strong>early preview of architectural ideas intended for Qwen4</strong>." },
+        { type: "paragraph", html: "Qwen3.8-Flash-Next is an open-weight <strong>multimodal mixture-of-experts model</strong> from Qwen. The company describes it as both a cost-efficiency-focused model and an <strong>early preview of architectural ideas intended for Qwen4</strong>." },
         { type: "paragraph", html: "The open weights were announced on <strong>August 26, 2026</strong>. Qwen says the model uses a 125B-parameter main network plus 51B additional N-gram embedding parameters, while activating about 6B parameters per token. It natively supports <strong>262,144 tokens of context</strong> and can be extended to <strong>1 million tokens with YaRN</strong>." },
         { type: "note", html: "The release is open weight. That is more precise than assuming every surrounding service component is open source." },
       ],
@@ -66,7 +66,7 @@ const qwen: BlogArticle = {
       id: "architecture",
       title: "What makes Qwen3.8-Flash-Next different?",
       blocks: [
-        { type: "paragraph", html: "The release is notable because Qwen is exposing architectural changes before the broader Qwen4 family arrives. The company highlights four areas: attention, residual connections, embeddings and optimization." },
+        { type: "paragraph", html: "At launch, Qwen used the release to preview architectural changes ahead of the broader Qwen4 family. The company highlights four areas: attention, residual connections, embeddings and optimization." },
         { type: "subheading", text: "1. Qwen Sparse Attention" },
         { type: "paragraph", html: "Qwen3.8-Flash-Next combines Gated DeltaNet with a sparse-attention mechanism called <strong>Qwen Sparse Attention (QSA)</strong>. Qwen says QSA reduces the computational cost of long-context attention by selecting important context at a micro-block level rather than processing every token equally." },
         { type: "subheading", text: "2. Gated Residual" },
@@ -89,10 +89,9 @@ const qwen: BlogArticle = {
       id: "pricing-api",
       title: "Pricing and current API availability",
       blocks: [
-        { type: "paragraph", html: "Qwen's launch announcement lists the hosted <strong>Qwen3.8-Flash</strong> service at <strong>$0.16 per million input tokens</strong> and <strong>$0.47 per million output tokens</strong>. These are launch-post prices and may change." },
-        { type: "paragraph", html: "As of the factual review on <strong>August 27, 2026</strong>, Qwen's official launch article still labels the managed QwenCloud API as <strong>“coming soon.”</strong> Qwen's official Hugging Face model card links to a QwenCloud model overview and documents self-hosted API usage, but that does not independently confirm that the managed QwenCloud endpoint is live." },
-        { type: "note", html: "The open weights are available for self-hosting. Managed QwenCloud API access has been announced, but this article does not treat it as verified live production access yet." },
-        { type: "paragraph", html: "The hosted model name shown by Qwen is <code>qwen3.8-flash</code>. Qwen says its APIs support Anthropic-compatible and OpenAI-compatible interfaces, and its launch material includes setup examples for Claude Code and Codex." },
+        { type: "paragraph", html: "Alibaba Cloud Model Studio documents the hosted <a href=\"https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash\"><code>qwen3.8-flash</code> API</a>. It is separate from the downloadable Qwen3.8-Flash-Next weights used for self-hosting." },
+        { type: "paragraph", html: "As of December 8, 2026, the standard uncached rate in Singapore (International deployment) is <strong>US$0.15 per million input tokens</strong> and <strong>US$0.47 per million output tokens</strong>. Rates can differ by deployment scope and cache usage." },
+        { type: "paragraph", html: "Alibaba documents OpenAI-compatible and Anthropic-compatible API options. Confirm the endpoint and model availability for your account's deployment region before migrating production traffic." },
       ],
     },
     {
@@ -109,7 +108,7 @@ const qwen: BlogArticle = {
       title: "Open weights and what the release means for Qwen4",
       blocks: [
         { type: "paragraph", html: "Qwen has released the model weights through its official Hugging Face organization and ModelScope. Anyone planning commercial deployment should review the current model license and hosting terms directly before use." },
-        { type: "paragraph", html: "Qwen explicitly describes Qwen3.8-Flash-Next as an <strong>early preview of the architecture that will be used for Qwen4</strong>. That does not mean Qwen4 itself has launched." },
+        { type: "paragraph", html: "Qwen described the August 2026 release as an <strong>early preview of architectural ideas for Qwen4</strong>. Alibaba now documents <a href=\"https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b\">Qwen4-35B-A3B</a> as a separate model; Qwen3.8-Flash-Next is not the same release." },
         { type: "paragraph", html: "Qwen3.8-Flash-Next is positioned around cost efficiency and architectural experimentation, while Qwen3.8-Max is the flagship end of the Qwen3.8 family. A detailed comparison should wait until current pricing, API access, benchmark coverage and production behavior for both models are verified side by side." },
       ],
     },
@@ -118,7 +117,7 @@ const qwen: BlogArticle = {
       title: "Who should pay attention to Qwen3.8-Flash?",
       blocks: [
         { type: "paragraph", html: "The model is particularly relevant to developers building high-volume AI applications, coding assistants, long-context workflows and agentic systems where token cost and inference efficiency matter." },
-        { type: "paragraph", html: "It may also be worth watching for teams using Claude Code or Codex-style development workflows because Qwen has explicitly documented compatibility paths for those interfaces. Teams that need a managed endpoint should wait for unambiguous QwenCloud availability confirmation before planning a production migration." },
+        { type: "paragraph", html: "Teams considering the hosted API for coding workflows should test their actual client, tool calls and representative prompts before switching production traffic." },
       ],
     },
     {
@@ -130,15 +129,17 @@ const qwen: BlogArticle = {
         { type: "subheading", text: "What is the context window?" },
         { type: "paragraph", html: "The open-weight model natively supports <strong>262,144 tokens</strong> and can extend to <strong>1 million tokens with YaRN</strong>, according to Qwen." },
         { type: "subheading", text: "How much does Qwen3.8-Flash cost?" },
-        { type: "paragraph", html: "Qwen's launch post lists the hosted service at <strong>$0.16 per million input tokens</strong> and <strong>$0.47 per million output tokens</strong>." },
+        { type: "paragraph", html: "Alibaba Cloud lists standard uncached Singapore International rates of <strong>US$0.15 per million input tokens</strong> and <strong>US$0.47 per million output tokens</strong>. Check the current pricing for your deployment scope." },
         { type: "subheading", text: "Is Qwen3.8-Flash-Next Qwen4?" },
-        { type: "paragraph", html: "No. Qwen says it is an early preview of architectural changes intended for Qwen4." },
+        { type: "paragraph", html: "No. The August open-weight release previewed architectural ideas; it is distinct from the Qwen4 models released later." },
         { type: "subheading", text: "What should be watched next?" },
-        { type: "paragraph", html: "The highest-value update will be confirmation that the managed Qwen3.8-Flash API is fully live, followed by updated pricing, independent benchmarks, wider provider availability or new information about Qwen4." },
+        { type: "paragraph", html: "Look for independent benchmarks and measure cost, latency and quality on your own workload before committing to a provider." },
       ],
     },
   ],
   sources: [
+    { label: "Alibaba Cloud Model Studio — hosted Qwen3.8-Flash and pricing", url: "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash" },
+    { label: "Alibaba Cloud Model Studio — Qwen4-35B-A3B", url: "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b" },
     { label: "Qwen — Qwen3.8-Flash-Next launch announcement", url: "https://qwen.ai/blog?id=qwen3.8-flash-next" },
     { label: "Qwen — official Hugging Face model card", url: "https://huggingface.co/Qwen/Qwen3.8-Flash-Next" },
     { label: "Reuters — Alibaba's Qwen launches Qwen3.8-Flash", url: "https://www.reuters.com/business/retail-consumer/alibabas-qwen-launches-qwen38-flash-ai-model-with-lower-training-costs-2026-08-26/" },
@@ -706,7 +707,7 @@ const qwenLocal: BlogArticle = {
   category: "AI",
   author: "Project Monet",
   datePublished: "2026-08-27",
-  dateModified: "2026-08-27",
+  dateModified: "2026-12-08",
   ogAlt: "Project Monet editorial graphic for running Qwen3.8 Flash Next locally with GGUF and local hardware",
   sections: [
     {
@@ -809,6 +810,9 @@ const qwenLocal: BlogArticle = {
         { type: "note", html: "<code>llama-server -hf unsloth/Qwen3.8-Flash-Next-GGUF:UD-Q4_K_XL -c 8192</code>" },
         { type: "paragraph", html: "The equivalent Ollama path published on the community model card is <code>ollama run hf.co/unsloth/Qwen3.8-Flash-Next-GGUF:UD-Q4_K_XL</code>. Start with a modest context, verify the downloaded variant and inspect startup logs for offload and memory allocation." },
         { type: "note", html: "These commands use an Unsloth conversion. They are not Qwen-authored setup instructions, and runtime support may depend on a recent llama.cpp release or architecture-specific changes." },
+        { type: "subheading", text: "Alternative: the llama.cpp project’s GGUF conversion" },
+        { type: "paragraph", html: "The llama.cpp project publishes a separate <a href=\"https://huggingface.co/ggml-org/Qwen3.8-Flash-Next-GGUF\">ggml-org GGUF conversion</a>. Its model card lists <strong>Q2_K at about 83.1 GB</strong> and <strong>IQ4_NL at about 102 GB</strong>. These are model download sizes before optional companion files and runtime overhead, not RAM or VRAM requirements." },
+        { type: "paragraph", html: "Check the model card for the current quickstart and choose the quantization before downloading. This is a maintainer conversion, not an official Qwen weight release." },
       ],
     },
     {
@@ -840,6 +844,7 @@ const qwenLocal: BlogArticle = {
     { label: "Qwen — Qwen Community License 1.0", url: "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE" },
     { label: "Qwen — Qwen3.8-Flash-Next launch announcement", url: "https://qwen.ai/blog?id=qwen3.8-flash-next" },
     { label: "Unsloth — community Qwen3.8-Flash-Next GGUF builds", url: "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF" },
+    { label: "llama.cpp project — Qwen3.8-Flash-Next GGUF builds", url: "https://huggingface.co/ggml-org/Qwen3.8-Flash-Next-GGUF" },
     { label: "llama.cpp — official releases", url: "https://github.com/ggml-org/llama.cpp/releases" },
   ],
   relatedPaths: ["/blog/qwen3-8-flash-next", "/blog/accuknox-agentz-ai-agent-platform", "/resources/website-content-checklist"],
