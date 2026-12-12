@@ -57,7 +57,6 @@ const jsonLd = [
     name: "Project Monet",
     url: "https://www.projectmonet.space/",
     email: "contact@projectmonet.space",
-    telephone: "+91-8290096163",
     logo: "https://www.projectmonet.space/favicon.svg",
     sameAs: ["https://www.projectmonet.com/"],
   },
@@ -565,7 +564,6 @@ export default function Home() {
         <a className="footer-brand" href="#top">Project Monet<span>.</span></a>
         <div className="footer-contact">
           <a href="mailto:contact@projectmonet.space">contact@projectmonet.space</a>
-          <a href="tel:+918290096163">+91 82900 96163</a>
         </div>
         <div className="footer-meta">
           <span>Websites for local businesses</span>

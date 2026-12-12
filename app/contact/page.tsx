@@ -17,7 +17,6 @@ export default function ContactPage() {
       <section>
         <h2>Business contact</h2>
         <p>Email: <a href="mailto:contact@projectmonet.space">contact@projectmonet.space</a></p>
-        <p>Phone: <a href="tel:+918290096163">+91 82900 96163</a></p>
         <p>Website: <a href="https://www.projectmonet.space/">www.projectmonet.space</a></p>
       </section>
 

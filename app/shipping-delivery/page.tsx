@@ -37,7 +37,7 @@ export default function ShippingDeliveryPolicy() {
 
       <section>
         <h2>Delivery support</h2>
-        <p>If you cannot access a delivered item, contact <a href="mailto:contact@projectmonet.space">contact@projectmonet.space</a> or call <a href="tel:+918290096163">+91 82900 96163</a>. We will verify the delivery details and resend or restore access where reasonably possible.</p>
+        <p>If you cannot access a delivered item, contact <a href="mailto:contact@projectmonet.space">contact@projectmonet.space</a>. We will verify the delivery details and resend or restore access where reasonably possible.</p>
       </section>
     </LegalShell>
   );
